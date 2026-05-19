@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="Enrollment Score">
+        <template if:true={scoreData}>
+            <div class="slds-p-around_medium">
+                <p>
+                    <strong>Priority:</strong>
+                    {scoreData.priority}
+                </p>
+                <p>
+                    <strong>Score:</strong>
+                    {scoreData.score}
+                </p>
+                <p>
+                    <strong>Action:</strong>
+                    {scoreData.recommendedAction}
+                </p>
+                <p>
+                    <strong>Source:</strong>
+                    {scoreData.sourceSystem}
+                </p>
+            </div>
+        </template>
+
+        <template if:false={scoreData}>
+            <div class="slds-p-around_medium">
+                No enrollment score available yet
+            </div>
+        </template>
+    </lightning-card>
+</template>
